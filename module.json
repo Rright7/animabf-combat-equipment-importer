@@ -1,0 +1,38 @@
+{
+  "id": "animabf-combat-equipment-importer",
+  "title": "ABF Combat Equipment Importer",
+  "description": "Extiende el importador de fichas de Excel del sistema AnimaBeyondFoundry para importar armas, armaduras y munición vinculadas al compendio del sistema. Robusto frente a cambios del Excel comunitario.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "Rright7",
+      "url": "https://github.com/Rright7"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "languages": [
+    { "lang": "es", "name": "Español", "path": "lang/es.json" },
+    { "lang": "en", "name": "English", "path": "lang/en.json" }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "animabf",
+        "type": "system",
+        "compatibility": {
+          "minimum": "2.2.0"
+        }
+      }
+    ]
+  },
+  "license": "MIT",
+  "flags": {},
+  "socket": false,
+  "library": false
+}

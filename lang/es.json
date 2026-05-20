@@ -1,0 +1,11 @@
+{
+  "animabf-combat-equipment-importer.settings.enableImporter.name": "Habilitar import extendido de armas/armaduras",
+  "animabf-combat-equipment-importer.settings.enableImporter.hint": "Tras el import nativo del sistema, lee del Excel también las armas (Tabla_Combate) y armaduras, y las añade al actor vinculadas al compendio del sistema. Recomendado: activado.",
+  "animabf-combat-equipment-importer.settings.notifyOnMissingMatch.name": "Avisar de armas/armaduras no encontradas",
+  "animabf-combat-equipment-importer.settings.notifyOnMissingMatch.hint": "Si una arma o armadura del Excel no tiene match en el compendio del sistema, mostrar notificación al GM y crearla con los datos del Excel como fallback.",
+  "animabf-combat-equipment-importer.notif.startWeapons": "Importando armas del Excel…",
+  "animabf-combat-equipment-importer.notif.startArmors": "Importando armaduras del Excel…",
+  "animabf-combat-equipment-importer.notif.summary": "Importadas {weapons} armas y {armors} armaduras",
+  "animabf-combat-equipment-importer.notif.notFound": "{type} '{name}' no encontrada en el compendio. Se creó con los datos del Excel.",
+  "animabf-combat-equipment-importer.notif.notExcel": "Este Excel no parece una ficha estándar de Anima. Faltan referencias clave (Tabla_Combate o header de Armadura)."
+}

@@ -1,0 +1,11 @@
+{
+  "animabf-combat-equipment-importer.settings.enableImporter.name": "Enable extended weapon/armor import",
+  "animabf-combat-equipment-importer.settings.enableImporter.hint": "After the native system import, also reads weapons (Tabla_Combate) and armors from the Excel and adds them to the actor linked to the system compendium. Recommended: enabled.",
+  "animabf-combat-equipment-importer.settings.notifyOnMissingMatch.name": "Notify about unmatched weapons/armors",
+  "animabf-combat-equipment-importer.settings.notifyOnMissingMatch.hint": "If a weapon or armor from the Excel has no match in the system compendium, show a notification to the GM and create it with raw Excel data as fallback.",
+  "animabf-combat-equipment-importer.notif.startWeapons": "Importing weapons from Excel…",
+  "animabf-combat-equipment-importer.notif.startArmors": "Importing armors from Excel…",
+  "animabf-combat-equipment-importer.notif.summary": "Imported {weapons} weapons and {armors} armors",
+  "animabf-combat-equipment-importer.notif.notFound": "{type} '{name}' not found in compendium. Created with raw Excel data.",
+  "animabf-combat-equipment-importer.notif.notExcel": "This Excel doesn't look like a standard Anima sheet. Missing key references (Tabla_Combate or Armor header)."
+}
