@@ -2,7 +2,7 @@
 
 Módulo *companion* para el sistema [AnimaBeyondFoundry](https://github.com/AnimaBeyondDevelop/AnimaBeyondFoundry) en Foundry VTT v13.
 
-Extiende el importador de fichas de Excel del sistema para importar **armas, armaduras y munición** vinculadas al compendio del sistema. El sistema base no las importa: se quedaba la sección de combate vacía y había que rellenarla a mano.
+Extiende el importador de fichas de Excel del sistema para importar **armas, armaduras y munición** vinculadas al compendio del sistema.
 
 ## Qué hace
 
